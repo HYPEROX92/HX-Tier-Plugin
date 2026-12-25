@@ -1,0 +1,8 @@
+wins-needed: 3          # first to 3 = at most 5 rounds
+match-health: 20.0      # 20.0 = 10 hearts, 40.0 = 20 hearts
+win-title: "YOU WON!"
+lose-title: "YOU LOSE!"
+duel-requests-count-for-tier: false
+border:
+  sword:   { size: 80,  seconds: 300 }
+  endgame: { size: 200, seconds: 600 }

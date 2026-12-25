@@ -1,0 +1,34 @@
+name: Duels
+version: 1.0
+main: me.duels.DuelsPlugin
+api-version: '26.4'
+softdepend: [Multiverse-Core]
+permissions:
+  duels.admin:
+    default: op
+commands:
+  duel: {usage: "/duel <player> <sword|endgame> | accept | deny"}
+  msg: {usage: "/msg <player> <message>", aliases: [tell, w]}
+  r: {usage: "/r <message>"}
+  leavequeue: {}
+  setlobby: {permission: duels.admin}
+  seta1splayer1spawn: {permission: duels.admin}
+  seta1splayer2spawn: {permission: duels.admin}
+  seta1cplayer1spawn: {permission: duels.admin}
+  seta1cplayer2spawn: {permission: duels.admin}
+  seta2splayer1spawn: {permission: duels.admin}
+  seta2splayer2spawn: {permission: duels.admin}
+  seta2cplayer1spawn: {permission: duels.admin}
+  seta2cplayer2spawn: {permission: duels.admin}
+  seta3splayer1spawn: {permission: duels.admin}
+  seta3splayer2spawn: {permission: duels.admin}
+  seta3cplayer1spawn: {permission: duels.admin}
+  seta3cplayer2spawn: {permission: duels.admin}
+  seta4splayer1spawn: {permission: duels.admin}
+  seta4splayer2spawn: {permission: duels.admin}
+  seta4cplayer1spawn: {permission: duels.admin}
+  seta4cplayer2spawn: {permission: duels.admin}
+  seta5splayer1spawn: {permission: duels.admin}
+  seta5splayer2spawn: {permission: duels.admin}
+  seta5cplayer1spawn: {permission: duels.admin}
+  seta5cplayer2spawn: {permission: duels.admin}
